@@ -1,7 +1,7 @@
 # BeastScraper
 
-[![CI](https://github.com/playxgaming/beast-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/playxgaming/beast-scraper/actions/workflows/ci.yml)
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/playxgaming/beast-scraper)
+[![CI](https://github.com/AEGIS-LABz/beast-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/AEGIS-LABz/beast-scraper/actions/workflows/ci.yml)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/AEGIS-LABz/beast-scraper)
 
 A free, self-hostable Python API for webpages, crawling, web search, research PDFs, and YouTube metadata/transcripts. Includes a playground, Swagger docs, SQLite caching, and a Python client. No paid scraping API, LLM subscription, or paid proxy is required.
 
@@ -24,7 +24,7 @@ Requires Python 3.11+.
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/playxgaming/beast-scraper.git
+git clone https://github.com/AEGIS-LABz/beast-scraper.git
 cd beast-scraper
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -37,7 +37,7 @@ beast-scraper
 macOS / Linux:
 
 ```bash
-git clone https://github.com/playxgaming/beast-scraper.git
+git clone https://github.com/AEGIS-LABz/beast-scraper.git
 cd beast-scraper
 python3 -m venv .venv
 source .venv/bin/activate
