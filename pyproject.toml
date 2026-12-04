@@ -31,7 +31,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-pdf = ["pymupdf4llm>=0.0.17,<1"]
+pdf = ["pymupdf4llm>=0.0.17,<3"]
 pro = [
     "crawl4ai>=0.4.0",
     "scrapling[fetchers]>=0.2.9",
